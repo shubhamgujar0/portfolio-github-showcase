@@ -6,7 +6,8 @@ An interactive, dark-themed developer portfolio template built with **Next.js 16
 
 ## Live Demo
 
-https://portfolio-github-showcase.vercel.app/
+- Template demo: https://portfolio-github-showcase.vercel.app/
+- My portfolio: https://shubham-portfolio-zeta-five.vercel.app/
 
 ## Features
 
