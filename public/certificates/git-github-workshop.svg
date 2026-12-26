@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1200" y2="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13102A" />
+      <stop offset="100%" stop-color="#070914" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="840" rx="28" fill="url(#bg3)" />
+  <rect x="28" y="28" width="1144" height="784" rx="20" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="2" />
+  <text x="600" y="180" text-anchor="middle" font-family="monospace" font-size="22" letter-spacing="6" fill="#A78BFA">SAMPLE CERTIFICATE 3 · TECHNICAL</text>
+  <text x="600" y="310" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="52" fill="#F8FAFC">Sample Certificate 3</text>
+  <text x="600" y="425" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" fill="#94A3B8">Awarded to</text>
+  <text x="600" y="505" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="56" fill="#C4B5FD">Your Name</text>
+  <line x1="360" y1="540" x2="840" y2="540" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="2" />
+  <text x="600" y="645" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" fill="#CBD5E1">Your Organisation · Month 20XX</text>
+</svg>

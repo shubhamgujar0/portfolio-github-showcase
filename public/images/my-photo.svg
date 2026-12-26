@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" fill="none">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#4AC8FF" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#05070D" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bodyGrad" x1="270" y1="260" x2="270" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="120" y1="140" x2="420" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0" y1="560" x2="0" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070D" stop-opacity="0" />
+      <stop offset="100%" stop-color="#05070D" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="270" cy="310" r="240" fill="url(#aura)" />
+
+  <!-- Head silhouette -->
+  <circle cx="270" cy="215" r="82" fill="url(#bodyGrad)" stroke="url(#rimGrad)" stroke-width="2.5" />
+  <circle cx="270" cy="215" r="98" stroke="#38BDF8" stroke-opacity="0.18" stroke-dasharray="6 8" stroke-width="1.5" />
+
+  <!-- Shoulders / torso silhouette -->
+  <path
+    d="M95 690 C95 495, 165 375, 270 375 C375 375, 445 495, 445 690 Z"
+    fill="url(#bodyGrad)"
+    stroke="url(#rimGrad)"
+    stroke-width="2.5"
+  />
+
+  <!-- Minimal geometric accent -->
+  <text x="270" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="44" fill="#7DD3FC" opacity="0.85">YN</text>
+  <text x="270" y="510" text-anchor="middle" font-family="monospace" font-size="15" letter-spacing="3" fill="#94A3B8">PORTRAIT PLACEHOLDER</text>
+
+  <rect x="0" y="560" width="540" height="160" fill="url(#bottomFade)" />
+</svg>
