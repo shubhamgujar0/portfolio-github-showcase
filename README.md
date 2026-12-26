@@ -1,6 +1,19 @@
 # Developer Portfolio Template
 
-An interactive, dark-themed developer portfolio template built with **Next.js 16**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **GSAP**, and **Three.js**, featuring a cinematic hero, 3D interactive laptops, a certificate carousel, and scroll-driven animations.
+**By [shubhamgujar0](https://github.com/shubhamgujar0)** · Built with AI-assisted development
+
+An interactive, dark-themed developer portfolio template built with **Next.js 16**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **GSAP**, and **Three.js**.
+
+## Live Demo
+
+https://portfolio-github-showcase.vercel.app/
+
+## Features
+
+- Cinematic hero section
+- 3D interactive laptops
+- Certificate carousel
+- Scroll-driven animations
 
 ## How to Run
 
@@ -23,10 +36,14 @@ npm start
 - `src/data/portfolio.ts` — Personal info, tagline, education, skills, projects, workshops, certificates, and vision.
 - `src/components/AboutEducationSection.tsx` — About paragraphs, education heading, and quick facts.
 - `src/components/HeroSection.tsx`, `src/components/PixelName.tsx`, `src/components/CppCodeWindow.tsx` — Hero display name and code window snippet.
-- `src/components/PersonalityVisionContactSection.tsx` — Contact buttons (wire your links/email) and footer text.
+- `src/components/PersonalityVisionContactSection.tsx` — Contact buttons (add your links/email) and footer text.
 - `src/app/layout.tsx`, `src/app/opengraph-image.tsx`, `src/app/icon.svg` — Site metadata, social preview image, and favicon.
 - `public/images/` and `public/certificates/` — Replace the placeholder SVGs with your own portrait and certificate images.
 
+## License
+
+MIT License. See [LICENSE](LICENSE).
+
 ## Credit
 
-Created by [shubhamgujar0](https://github.com/shubhamgujar0). Please keep this credit in the footer and README when using or modifying this template.
+Created by [shubhamgujar0](https://github.com/shubhamgujar0). Please keep this credit in the footer and README when using or modifying this template. If you use this template, I’d appreciate it if you keep the credit.
